@@ -1,0 +1,5 @@
+﻿1|Casa simples|Casa pequena com 2 quartos e garagem|Centro|Aracaju|100|200000|Em Estoque
+2|Apartamento padrão|Apartamento com varanda e vista parcial do mar|Atalaia|Aracaju|80|150000|Em Estoque
+3|Casa ampla|Casa com 3 quartos, quintal e área de lazer|Farolândia|Aracaju|250|500000|Em Estoque
+4|Casa de luxo|Casa grande com piscina, garagem e acabamento premium|Jardins|Aracaju|350|800000|Em Estoque
+5|Mansão|Imóvel de alto padrão com vários quartos, piscina e área gourmet|Zona Sul|Aracaju|2200|2000000|Em Estoque

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LucasOliveira_LaboratorioProgramacao/1.0.0": {
+        "runtime": {
+          "LucasOliveira_LaboratorioProgramacao.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LucasOliveira_LaboratorioProgramacao/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
